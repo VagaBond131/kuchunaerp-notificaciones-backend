@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+appsettings*.json
+!appsettings.example.json
+.env*
+secrets.json
+*firebase-adminsdk*.json
+*service-account*.json
+*.pfx
+*.pem
+*.key
